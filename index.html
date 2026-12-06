@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MobileriaLisi | Kuzhina, Dhoma Gjumi, Paradhoma, Komoda</title>
+<meta name="description" content="MobileriaLisi prodhon kuzhina, dhoma gjumi, paradhoma dhe komoda. Punojmë edhe me porosi sipas masave tuaja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf6f0;--sand:#f1e7d9;--sand2:#e8d9c4;
+  --wood:#8a5a36;--wood-d:#6b4325;--wood-l:#c49a6c;
+  --ink:#2d2119;--text:#5e4f43;--white:#fff;
+  --olive:#5f6b45;
+  --r:18px;--sh:0 18px 50px -20px rgba(74,48,26,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font:16px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:Outfit,system-ui,sans-serif;color:var(--ink);line-height:1.15;letter-spacing:-.02em;font-weight:600}
+h2{font-size:clamp(30px,3.6vw,46px)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.container{max-width:1240px;margin:0 auto;padding:0 20px}
+.section{padding:clamp(64px,8vw,110px) 0}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--sand);color:var(--wood);font:600 14px Outfit,sans-serif;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--wood)}
+.sub{font-size:17px;max-width:58ch;margin-top:16px}
+.center{text-align:center}.center .sub{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:12px;font:600 16px Outfit,sans-serif;border:2px solid transparent;cursor:pointer;transition:all .25s ease}
+.btn-primary{background:var(--wood);color:#fff;box-shadow:0 10px 24px -10px rgba(138,90,54,.7)}
+.btn-primary:hover{background:var(--wood-d);transform:translateY(-2px)}
+.btn-outline{border-color:var(--sand2);color:var(--ink);background:#fff}
+.btn-outline:hover{border-color:var(--wood);color:var(--wood)}
+.img{background:linear-gradient(135deg,#d8bb95,#b88a5c);overflow:hidden}
+.img img{width:100%;height:100%;object-fit:cover}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--wood-l);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<style>
+.topbar{background:var(--ink);color:#e9dccb;font-size:14px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px;flex-wrap:wrap}
+.topbar .tl{display:flex;gap:24px;flex-wrap:wrap}
+.topbar span{display:inline-flex;align-items:center;gap:7px}
+.topbar svg{color:var(--wood-l)}
+.soc{display:flex;gap:14px}
+.soc a{opacity:.85}.soc a:hover{opacity:1;color:var(--wood-l)}
+@media(max-width:700px){.topbar .tl span:nth-child(2),.soc{display:none}}
+</style>
+<div class="topbar">
+  <div class="container">
+    <div class="tl">
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+383 44 123 456</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>E hënë – E shtunë: 08:00 – 18:00</span>
+    </div>
+    <div class="soc">
+      <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+      <a href="#" aria-label="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.7 3.9 4 4v3.3c-1.5 0-2.9-.4-4-1.2V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<style>
+.header{position:sticky;top:0;z-index:50;background:rgba(250,246,240,.92);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.header.scrolled{border-color:var(--sand2);box-shadow:0 8px 30px -18px rgba(74,48,26,.4)}
+.header .container{display:flex;align-items:center;gap:30px;height:82px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#000;flex:none;box-shadow:0 4px 14px -6px rgba(0,0,0,.5)}
+.logo-text{font:700 24px/1 Outfit,sans-serif;color:var(--ink);letter-spacing:-.02em}
+.logo-text span{color:var(--wood)}
+.logo small{display:block;font:500 12px "DM Sans",sans-serif;color:var(--text);margin-top:4px;letter-spacing:.04em}
+.menu{display:flex;gap:6px;margin-left:auto}
+.menu a{padding:10px 14px;border-radius:10px;font:500 16px Outfit,sans-serif;color:var(--ink);transition:background .2s,color .2s}
+.menu a:hover{background:var(--sand);color:var(--wood)}
+.header .btn{min-height:48px;padding:0 22px}
+.toggle{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:1px solid var(--sand2);background:#fff;cursor:pointer;color:var(--ink)}
+@media(max-width:960px){
+  .menu{position:absolute;top:82px;left:0;right:0;flex-direction:column;gap:2px;background:var(--bg);padding:12px 20px 22px;border-bottom:1px solid var(--sand2);box-shadow:0 20px 30px -20px rgba(0,0,0,.2);display:none;margin:0}
+  .menu.open{display:flex}.menu a{padding:14px}
+  .toggle{display:grid;place-items:center}.header .btn{display:none}
+}
+</style>
+<header class="header" id="header">
+  <div class="container">
+    <a href="#ballina" class="logo" aria-label="MobileriaLisi">
+      <img class="logo-mark" src="images/logo.png" alt="Logo e MobileriaLisi" width="52" height="52">
+      <span><span class="logo-text">Mobileria<span>Lisi</span></span><small>Mobilje me porosi</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#ballina">Ballina</a>
+      <a href="#produktet">Produktet</a>
+      <a href="#porosi">Me porosi</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#rreth">Rreth nesh</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="btn btn-primary">Kërko ofertë</a>
+    <button class="toggle" id="toggle" aria-label="Hap menynë" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<style>
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(60px,7vw,100px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-10%;top:0;width:60%;height:100%;background:var(--sand);border-radius:0 0 0 220px;z-index:-1}
+.hero .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(38px,5vw,64px);font-weight:700;margin-bottom:20px}
+.hero h1 span{color:var(--wood)}
+.hero p.lead{font-size:18px;max-width:50ch;margin-bottom:32px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--sand2);flex-wrap:wrap}
+.trust div{display:flex;align-items:center;gap:12px}
+.trust .ic{width:46px;height:46px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--wood);box-shadow:0 6px 18px -10px rgba(74,48,26,.4)}
+.trust b{display:block;color:var(--ink);font:600 16px Outfit,sans-serif;line-height:1.2}
+.trust small{font-size:14px}
+.hero-visual{position:relative}
+.hero-main{border-radius:28px;aspect-ratio:5/5.4;box-shadow:var(--sh)}
+.hero-small{position:absolute;left:-40px;bottom:-30px;width:42%;aspect-ratio:1;border-radius:22px;border:8px solid var(--bg);box-shadow:var(--sh)}
+.float-card{position:absolute;right:-18px;top:36px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:var(--sh);display:flex;align-items:center;gap:14px;max-width:250px}
+.float-card .ic{width:44px;height:44px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;flex:none}
+.float-card b{display:block;color:var(--ink);font:600 15px Outfit,sans-serif}
+.float-card small{font-size:13px;line-height:1.4;display:block}
+@media(max-width:900px){.hero .container{grid-template-columns:1fr}.hero::before{width:100%;right:0;top:auto;bottom:0;height:45%;border-radius:120px 0 0 0}.hero-small{left:-6px;bottom:-24px}.float-card{right:-6px;top:20px}}
+@media(max-width:480px){.float-card{max-width:200px;padding:12px 14px}.hero-small{width:38%}}
+</style>
+<section class="hero" id="ballina">
+  <div class="container">
+    <div>
+      <span class="pill"><i></i>Prodhim vendor me cilësi</span>
+      <h1>Mobilje që i japin shtëpisë suaj <span>ngrohtësi</span></h1>
+      <p class="lead">Kuzhina, dhoma gjumi, paradhoma dhe komoda të punuara me kujdes në punëtorinë tonë. Punojmë edhe me porosi, sipas masave dhe dëshirës suaj.</p>
+      <div class="hero-btns">
+        <a href="#kontakt" class="btn btn-primary">Kërko ofertë falas <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#produktet" class="btn btn-outline">Shiko produktet</a>
+      </div>
+      <div class="trust">
+        <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="9" width="20" height="7" rx="1.5"/><path d="M6 9v3M10 9v4M14 9v3M18 9v4"/></svg></span><p><b>Matje falas</b><small>Në shtëpinë tuaj</small></p></div>
+        <div><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8.5-4.5-1-8-3.5-8-8.5V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><p><b>Garanci</b><small>Për çdo punim</small></p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="img hero-main"><img src="images/kuzhine-e-zeze-ishull.jpg" alt="Kuzhinë e zezë mat me ishull, punim i MobileriaLisi" fetchpriority="high"></div>
+      <div class="img hero-small"><img src="images/garderobe-xham-ndricim.jpg" alt="Garderobë me dyer xhami dhe ndriçim LED"></div>
+      <div class="float-card"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></span><div><b>Projekt 3D falas</b><small>E shihni mobiljen para se ta prodhojmë</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUKTET -->
+<style>
+.products-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:46px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.pcard{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 10px 30px -18px rgba(74,48,26,.35);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
+.pcard:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.pcard .img{aspect-ratio:4/4.4}
+.pcard img{transition:transform .8s}
+.pcard:hover img{transform:scale(1.06)}
+.pbody{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.pbody h3{font-size:22px;margin-bottom:8px}
+.pbody p{font-size:15px;flex:1}
+.pbody ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.pbody li{font-size:13px;background:var(--bg);border:1px solid var(--sand2);padding:4px 10px;border-radius:999px}
+.more{display:inline-flex;align-items:center;gap:8px;color:var(--wood);font:600 15px Outfit,sans-serif}
+.more svg{transition:transform .25s}.pcard:hover .more svg{transform:translateX(4px)}
+@media(max-width:1020px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+</style>
+<section class="section" id="produktet">
+  <div class="container">
+    <div class="products-head">
+      <div><span class="pill"><i></i>Produktet tona</span><h2>Çfarë prodhojmë</h2></div>
+      <p class="sub" style="margin:0;max-width:46ch">Çdo produkt mund të përshtatet në masa, ngjyrë dhe material sipas hapësirës suaj.</p>
+    </div>
+    <div class="grid4">
+      <article class="pcard"><div class="img"><img loading="lazy" src="images/kuzhine-me-lamele.jpg" alt="Kuzhinë antracit me lamele druri"></div><div class="pbody"><h3>Kuzhina</h3><p>Kuzhina moderne dhe klasike, funksionale dhe të bukura, me pajisje të integruara.</p><ul><li>Formë L</li><li>Formë U</li><li>Me ishull</li></ul><a href="#kontakt" class="more" data-pick="Kuzhinë">Kërko ofertë <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="pcard"><div class="img"><img loading="lazy" src="images/dhome-gjumi-lis.jpg" alt="Dhomë gjumi me panele lisi dhe shtrat të veshur"></div><div class="pbody"><h3>Dhoma Gjumi</h3><p>Shtretër, dollapë, komodina dhe tualete në set të plotë, për çdo stil.</p><ul><li>Shtretër</li><li>Dollapë</li><li>Komodina</li></ul><a href="#kontakt" class="more" data-pick="Dhomë gjumi">Kërko ofertë <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="pcard"><div class="img"><img loading="lazy" src="images/paradhome-komode-pasqyre.jpg" alt="Paradhomë me komodë dhe pasqyrë, lis dhe antracit"></div><div class="pbody"><h3>Paradhoma</h3><p>Hyrje të rregullta me këpucore, varëse dhe pasqyra që kursejnë hapësirë.</p><ul><li>Këpucore</li><li>Varëse</li><li>Pasqyra</li></ul><a href="#kontakt" class="more" data-pick="Paradhomë">Kërko ofertë <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+      <article class="pcard"><div class="img"><img loading="lazy" src="images/tv-njesi-lamele.jpg" alt="TV njësi me lamele arre dhe sirtarë"></div><div class="pbody"><h3>Komoda</h3><p>Komoda me sirtarë, TV njësi dhe vitrina që e plotësojnë sallonin tuaj.</p><ul><li>Me sirtarë</li><li>TV njësi</li><li>Vitrina</li></ul><a href="#kontakt" class="more" data-pick="Komodë">Kërko ofertë <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ME POROSI BANNER -->
+<style>
+.custom{padding-bottom:clamp(64px,8vw,110px)}
+.custom-box{background:var(--wood);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);color:#f6ede2;position:relative}
+.custom-box::after{content:"";position:absolute;left:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;border:40px solid rgba(255,255,255,.06)}
+.custom-txt{padding:clamp(34px,5vw,64px);position:relative;z-index:1}
+.custom-txt .pill{background:rgba(255,255,255,.14);color:#fff}.custom-txt .pill i{background:#fff}
+.custom-txt h2{color:#fff}
+.custom-txt p{margin:16px 0 26px;font-size:17px;color:#f1e3d2}
+.checks{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin-bottom:32px}
+.checks li{display:flex;gap:10px;align-items:center;font-weight:500}
+.checks svg{flex:none;background:rgba(255,255,255,.18);border-radius:50%;padding:4px}
+.custom-box .btn-light{background:#fff;color:var(--wood-d)}
+.custom-box .btn-light:hover{background:var(--sand);transform:translateY(-2px)}
+.custom-box .img{min-height:340px;background-color:var(--wood-d)}
+@media(max-width:860px){.custom-box{grid-template-columns:1fr}.custom-box .img{order:-1;min-height:260px}}
+@media(max-width:480px){.checks{grid-template-columns:1fr}}
+</style>
+<section class="custom" id="porosi">
+  <div class="container">
+    <div class="custom-box">
+      <div class="custom-txt">
+        <span class="pill"><i></i>Punojmë edhe me porosi</span>
+        <h2>Keni një ide? Ne e bëjmë realitet.</h2>
+        <p>Çdo shtëpi është ndryshe. Prandaj prodhojmë mobilje sipas masave të sakta të hapësirës suaj, me materialin dhe ngjyrën që zgjidhni ju.</p>
+        <ul class="checks">
+          <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M6 12l4 4 8-8"/></svg>Dollapë në mur</li>
+          <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M6 12l4 4 8-8"/></svg>Nën shkallë</li>
+          <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M6 12l4 4 8-8"/></svg>Papafingo</li>
+          <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M6 12l4 4 8-8"/></svg>Lokale e zyra</li>
+        </ul>
+        <a href="#kontakt" class="btn btn-light" data-pick="Mobilje me porosi">Na tregoni idenë tuaj <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="img"><img loading="lazy" src="images/garderobe-arre-xham.jpg" alt="Garderobë arre me xham, e punuar me porosi"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESI -->
+<style>
+.process{background:var(--sand)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:50px;counter-reset:st}
+.step{background:#fff;border-radius:var(--r);padding:30px 26px;position:relative;counter-increment:st}
+.step::before{content:counter(st);position:absolute;top:24px;right:24px;font:700 42px/1 Outfit,sans-serif;color:var(--sand2)}
+.step .ic{width:58px;height:58px;border-radius:16px;background:var(--wood);color:#fff;display:grid;place-items:center;margin-bottom:22px}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{font-size:15px}
+@media(max-width:1020px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="section process">
+  <div class="container">
+    <div class="center"><span class="pill"><i></i>Si punojmë</span><h2>Nga takimi i parë deri te montimi</h2><p class="sub">Një proces i thjeshtë dhe i qartë, ku ju e dini çdo hap dhe çmimin para se të fillojmë.</p></div>
+    <div class="steps">
+      <div class="step"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><h3>Na kontaktoni</h3><p>Na telefononi ose plotësoni formularin dhe na tregoni çfarë ju nevojitet.</p></div>
+      <div class="step"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="9" width="20" height="7" rx="1.5"/><path d="M6 9v3M10 9v4M14 9v3M18 9v4"/></svg></span><h3>Matja dhe projekti</h3><p>Vijmë për matje falas dhe ju përgatisim projektin 3D me ofertën.</p></div>
+      <div class="step"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M3 21h18"/></svg></span><h3>Prodhimi</h3><p>Mobilja prodhohet në punëtorinë tonë me materiale cilësore.</p></div>
+      <div class="step"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 16V6h13v10M14 9h5l4 4v3H1"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><h3>Transporti dhe montimi</h3><p>E sjellim dhe e montojmë vetë, gati për përdorim.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<style>
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:34px 0 36px}
+.filters button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--sand2);background:#fff;color:var(--ink);font:500 15px Outfit,sans-serif;cursor:pointer;transition:all .2s}
+.filters button:hover{border-color:var(--wood)}
+.filters button.active{background:var(--wood);border-color:var(--wood);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gitem{position:relative;border-radius:var(--r);aspect-ratio:4/5;cursor:pointer}
+.gitem img{transition:transform .7s}
+.gitem:hover img{transform:scale(1.06)}
+.gitem .cap{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(255,255,255,.95);border-radius:12px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.gitem .cap b{color:var(--ink);font:600 16px Outfit,sans-serif}
+.gitem .cap span{font-size:13px;color:var(--wood);font-weight:700;white-space:nowrap}
+.gitem.hide{display:none}
+.gnote{text-align:center;font-size:13px;margin-top:22px;opacity:.8}
+@media(max-width:900px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gallery{grid-template-columns:1fr}}
+.lb{position:fixed;inset:0;background:rgba(30,22,16,.92);z-index:100;display:none;place-items:center;padding:20px}
+.lb.open{display:grid}
+.lb img{max-height:84vh;border-radius:14px}
+.lb button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer}
+</style>
+<section class="section" id="galeria">
+  <div class="container">
+    <div class="center"><span class="pill"><i></i>Galeria</span><h2>Disa nga punimet tona</h2></div>
+    <div class="filters" id="filters"></div>
+    <div class="gallery" id="gallery"></div>
+    <p class="gnote">Të gjitha fotot janë punime reale të MobileriaLisi.</p>
+  </div>
+  <div class="lb" id="lb" role="dialog" aria-label="Foto e zmadhuar"><button id="lbx" aria-label="Mbyll">×</button><img id="lbimg" alt=""></div>
+</section>
+
+<!-- RRETH NESH -->
+<style>
+.about .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,80px);align-items:center}
+.about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about-imgs .img{border-radius:var(--r)}
+.about-imgs .a1{aspect-ratio:3/4;grid-row:span 2}
+.about-imgs .a2,.about-imgs .a3{aspect-ratio:1}
+.about p.txt{margin:18px 0 28px;font-size:17px}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.feat{display:flex;gap:14px;background:#fff;border-radius:14px;padding:18px;border:1px solid var(--sand)}
+.feat .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--sand);color:var(--wood);display:grid;place-items:center}
+.feat b{display:block;color:var(--ink);font:600 16px Outfit,sans-serif;margin-bottom:2px}
+.feat small{font-size:14px;line-height:1.5;display:block}
+@media(max-width:900px){.about .container{grid-template-columns:1fr}}
+@media(max-width:480px){.feats{grid-template-columns:1fr}}
+</style>
+<section class="section about" id="rreth" style="padding-top:0">
+  <div class="container">
+    <div class="about-imgs">
+      <div class="img a1"><img loading="lazy" src="images/salloni-tv-raft.jpg" alt="Sallon me mur TV dhe rafte arre"></div>
+      <div class="img a2"><img loading="lazy" src="images/tv-njesi-metal.jpg" alt="TV njësi me dru dhe metal"></div>
+      <div class="img a3"><img loading="lazy" src="images/kuzhine-gri.jpg" alt="Kuzhinë gri me raft të ndriçuar"></div>
+    </div>
+    <div>
+      <span class="pill"><i></i>Rreth nesh</span>
+      <h2>Punëtori vendore, punë me shpirt</h2>
+      <p class="txt">MobileriaLisi është punëtori që prodhon mobilje për shtëpi me kujdes dhe përkushtim. Me ne flisni drejtpërdrejt me mjeshtrit që e projektojnë dhe e punojnë mobiljen tuaj, pa ndërmjetës dhe me çmime të qarta.</p>
+      <div class="feats">
+        <div class="feat"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-5 3-7.5 8-5.5 12.5C7.8 18 10 19 12 19s4.2-1 5.5-3.5C19.5 11 17 6 12 3zM12 8v14"/></svg></span><p><b>Material cilësor</b><small>Dru dhe pllaka nga furnitorë të besuar</small></p></div>
+        <div class="feat"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><p><b>Afate të sakta</b><small>Data e dorëzimit dihet që në fillim</small></p></div>
+        <div class="feat"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M16 15l2 2 4-4"/></svg></span><p><b>Çmime të qarta</b><small>Oferta e plotë para se të fillojmë</small></p></div>
+        <div class="feat"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8.5-4.5-1-8-3.5-8-8.5V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><p><b>Garanci</b><small>Për prodhimin dhe montimin</small></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<style>
+.cta{background:var(--ink);color:#e9dccb;border-radius:28px;padding:clamp(34px,5vw,60px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:var(--wood);opacity:.35}
+.cta h2{color:#fff;font-size:clamp(28px,3.2vw,40px);position:relative}
+.cta p{margin-top:10px;position:relative}
+.cta .btns{display:flex;gap:12px;flex-wrap:wrap;position:relative}
+.btn-wa{background:#25d366;color:#fff}.btn-wa:hover{background:#1fb457;transform:translateY(-2px)}
+</style>
+<div class="container" style="margin-bottom:clamp(64px,8vw,110px)">
+  <div class="cta">
+    <div><h2>Gati për mobiljen e re?</h2><p>Rezervoni matjen falas sot. Ju përgjigjemi brenda një dite pune.</p></div>
+    <div class="btns">
+      <a href="#kontakt" class="btn btn-primary">Kërko ofertë</a>
+      <a href="https://wa.me/38344123456" class="btn btn-wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- KONTAKT -->
+<style>
+.contact{background:var(--sand)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;margin-top:46px}
+.cinfo{display:grid;gap:16px;align-content:start}
+.ci{background:#fff;border-radius:16px;padding:20px;display:flex;gap:16px;align-items:center}
+.ci .ic{width:50px;height:50px;border-radius:14px;background:var(--wood);color:#fff;display:grid;place-items:center;flex:none}
+.ci small{display:block;font-size:14px}
+.ci b{color:var(--ink);font:600 17px Outfit,sans-serif}
+.map{border-radius:16px;overflow:hidden;min-height:220px;background:var(--sand2)}
+.map iframe{width:100%;height:100%;min-height:220px;border:0;display:block}
+.form{background:#fff;border-radius:22px;padding:clamp(24px,4vw,40px);display:grid;gap:18px;box-shadow:0 20px 50px -30px rgba(74,48,26,.4)}
+.form h3{font-size:26px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.form label{display:grid;gap:7px;font:500 15px Outfit,sans-serif;color:var(--ink)}
+.form input,.form select,.form textarea{font:16px "DM Sans",sans-serif;padding:13px 15px;border-radius:12px;border:1.5px solid var(--sand2);background:var(--bg);color:var(--ink);min-height:50px;width:100%;transition:border-color .2s,background .2s}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--wood);background:#fff;outline:none}
+.form textarea{min-height:120px;resize:vertical}
+.err{color:#b4412a;font-size:14px;min-height:1.2em}
+.ok{display:none;background:#eef2e6;border:1.5px solid var(--olive);color:#3d4a26;border-radius:12px;padding:14px 16px}
+.ok.show{display:block}
+.demo{font-size:13px;opacity:.75}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+</style>
+<section class="section contact" id="kontakt">
+  <div class="container">
+    <div class="center"><span class="pill" style="background:#fff"><i></i>Kontakt</span><h2>Kërkoni ofertë falas</h2><p class="sub">Plotësoni formularin ose na telefononi. Ju kontaktojmë sa më shpejt për të caktuar matjen.</p></div>
+    <div class="contact-grid">
+      <div class="cinfo">
+        <a class="ci" href="tel:+38344123456"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Telefon / WhatsApp</small><b>+383 44 123 456</b></span></a>
+        <a class="ci" href="mailto:info@mobilerialisi.com"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><b>info@mobilerialisi.com</b></span></a>
+        <div class="ci"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><small>Adresa</small><b>Rruga kryesore, Kosovë</b></span></div>
+        <div class="map"><iframe title="Harta" loading="lazy" src="https://www.google.com/maps?q=Kosovo&z=8&output=embed"></iframe></div>
+        <p class="demo">Kontaktet dhe adresa janë shembull për demo.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <h3>Na shkruani</h3>
+        <div class="row">
+          <label for="emri">Emri dhe mbiemri<input id="emri" autocomplete="name" placeholder="Arben Krasniqi"></label>
+          <label for="tel">Numri i telefonit<input id="tel" type="tel" autocomplete="tel" placeholder="+383 4x xxx xxx"></label>
+        </div>
+        <div class="row">
+          <label for="lloji">Produkti<select id="lloji"><option>Kuzhinë</option><option>Dhomë gjumi</option><option>Paradhomë</option><option>Komodë</option><option>Mobilje me porosi</option></select></label>
+          <label for="qyteti">Qyteti<input id="qyteti" autocomplete="address-level2" placeholder="p.sh. Ferizaj"></label>
+        </div>
+        <label for="msg">Mesazhi<textarea id="msg" placeholder="Përshkruani çfarë ju nevojitet, masat përafërsisht, ngjyrën që dëshironi..."></textarea></label>
+        <p class="err" id="err" aria-live="polite"></p>
+        <button class="btn btn-primary" type="submit">Dërgo kërkesën <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="ok" id="ok" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<style>
+.footer{background:var(--ink);color:#cbbba8;padding:70px 0 28px;font-size:15px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:40px}
+.footer .logo-text{color:#fff}
+.footer p.ab{margin-top:18px;max-width:34ch}
+.footer h4{color:#fff;font-size:17px;margin-bottom:18px}
+.footer ul{list-style:none;display:grid;gap:10px}
+.footer a:hover{color:var(--wood-l)}
+.fsoc{display:flex;gap:10px;margin-top:22px}
+.fsoc a{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;transition:background .2s}
+.fsoc a:hover{background:var(--wood);color:#fff}
+.fbottom{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.35);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.top-btn{position:fixed;right:30px;bottom:94px;z-index:60;width:44px;height:44px;border-radius:12px;border:0;background:var(--wood);color:#fff;cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.top-btn.show{opacity:1;pointer-events:auto}
+</style>
+<footer class="footer">
+  <div class="container">
+    <div class="fgrid">
+      <div>
+        <a href="#ballina" class="logo"><img class="logo-mark" src="images/logo.png" alt="Logo e MobileriaLisi" width="52" height="52"><span class="logo-text">Mobileria<span>Lisi</span></span></a>
+        <p class="ab">Kuzhina, dhoma gjumi, paradhoma dhe komoda. Punojmë edhe me porosi sipas masave tuaja.</p>
+        <div class="fsoc">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.7 3.9 4 4v3.3c-1.5 0-2.9-.4-4-1.2V15a6 6 0 1 1-6-6v3.3a2.7 2.7 0 1 0 2.7 2.7V3z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Produktet</h4><ul><li><a href="#produktet">Kuzhina</a></li><li><a href="#produktet">Dhoma gjumi</a></li><li><a href="#produktet">Paradhoma</a></li><li><a href="#produktet">Komoda</a></li><li><a href="#porosi">Me porosi</a></li></ul></div>
+      <div><h4>Linqe</h4><ul><li><a href="#ballina">Ballina</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#rreth">Rreth nesh</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li>+383 44 123 456</li><li>info@mobilerialisi.com</li><li>Hën – Sht: 08:00 – 18:00</li></ul></div>
+    </div>
+    <div class="fbottom"><span>© <span id="yr"></span> MobileriaLisi. Të gjitha të drejtat e rezervuara.</span><span>Krijuar nga <a href="https://ybuildks.com" style="color:var(--wood-l)">ybuild</a></span></div>
+  </div>
+</footer>
+<button class="top-btn" id="topBtn" aria-label="Kthehu lart"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<a class="wa-float" href="https://wa.me/38344123456" aria-label="Na shkruani në WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+{
+  const U=id=>`images/${id}.jpg`;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // header + menu
+  const header=document.getElementById('header'),menu=document.getElementById('menu'),toggle=document.getElementById('toggle'),topBtn=document.getElementById('topBtn');
+  const onScroll=()=>{header.classList.toggle('scrolled',scrollY>20);topBtn.classList.toggle('show',scrollY>700)};
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  toggle.addEventListener('click',()=>{const o=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',o)});
+  menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');toggle.setAttribute('aria-expanded','false')}});
+  topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+  // gallery
+  const items=[
+    ['kuzhine-e-zeze-ishull','Kuzhinë e zezë me ishull','kuzhina'],
+    ['dhome-gjumi-lis','Dhomë gjumi me panele lisi','gjumi'],
+    ['salloni-tv-raft','Sallon me rafte arre','komoda'],
+    ['kuzhine-me-lamele','Kuzhinë me lamele druri','kuzhina'],
+    ['garderobe-xham-ndricim','Garderobë me ndriçim','gjumi'],
+    ['tv-njesi-lamele','TV njësi me lamele','komoda'],
+    ['kuzhine-gri','Kuzhinë gri moderne','kuzhina'],
+    ['garderobe-arre-xham','Garderobë arre me xham','gjumi'],
+    ['tv-njesi-metal','TV njësi dru dhe metal','komoda'],
+    ['dhome-gjumi-arre','Dhomë gjumi me mur arre','gjumi'],
+    ['paradhome-komode-pasqyre','Paradhomë me pasqyrë','paradhoma']
+  ];
+  const cats={te:'Të gjitha',kuzhina:'Kuzhina',gjumi:'Dhoma gjumi',paradhoma:'Paradhoma',komoda:'Komoda & TV njësi'};
+  const label={kuzhina:'Kuzhinë',gjumi:'Dhomë gjumi',paradhoma:'Paradhomë',komoda:'Komodë'};
+  const gal=document.getElementById('gallery'),fil=document.getElementById('filters');
+  fil.innerHTML=Object.entries(cats).map(([k,v],i)=>`<button type="button" data-f="${k}" class="${i?'':'active'}">${v}</button>`).join('');
+  gal.innerHTML=items.map(([id,t,c])=>`<div class="img gitem" data-c="${c}" data-src="${U(id)}" tabindex="0" role="button" aria-label="Zmadho: ${t}"><img loading="lazy" src="${U(id)}" alt="${t}"><div class="cap"><b>${t}</b><span>${label[c]}</span></div></div>`).join('');
+  fil.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fil.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));const f=b.dataset.f;gal.querySelectorAll('.gitem').forEach(g=>g.classList.toggle('hide',f!=='te'&&g.dataset.c!==f))});
+  const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+  const openLb=g=>{lbimg.src=g.dataset.src;lbimg.alt=g.querySelector('img').alt;lb.classList.add('open')};
+  gal.addEventListener('click',e=>{const g=e.target.closest('.gitem');if(g)openLb(g)});
+  gal.addEventListener('keydown',e=>{const g=e.target.closest('.gitem');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openLb(g)}});
+  const closeLb=()=>lb.classList.remove('open');
+  document.getElementById('lbx').addEventListener('click',closeLb);
+  lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+  addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+
+  // image fallback: keep warm wood panel if a photo fails
+  document.querySelectorAll('.img img').forEach(i=>i.addEventListener('error',()=>{i.style.visibility='hidden'}));
+
+  // product links preselect form
+  const sel=document.getElementById('lloji');
+  document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.pick}));
+
+  // form
+  const form=document.getElementById('form'),ok=document.getElementById('ok'),err=document.getElementById('err');
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const emri=form.emri.value.trim(),tel=form.tel.value.trim();
+    if(!emri||tel.replace(/\D/g,'').length<8){err.textContent='Ju lutem shkruani emrin dhe një numër telefoni të saktë.';ok.classList.remove('show');return}
+    err.textContent='';
+    ok.textContent=`Faleminderit, ${emri}! Kërkesa juaj për "${sel.value}" u dërgua. Do t’ju kontaktojmë së shpejti në numrin ${tel}.`;
+    ok.classList.add('show');form.reset();
+  });
+}
+</script>
+</body>
+</html>
